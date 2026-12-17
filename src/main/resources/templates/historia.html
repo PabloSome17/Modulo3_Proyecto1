@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock World - Historia</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #151515;
+            color: white;
+        }
+
+        header {
+            background-color: #850000;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #222;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: red;
+        }
+
+        main {
+            text-align: center;
+            padding: 30px;
+        }
+
+        img {
+            width: 70%;
+            max-width: 700px;
+            border-radius: 10px;
+            margin: 15px;
+        }
+
+        section {
+            margin: 40px auto;
+            max-width: 900px;
+        }
+
+        footer {
+            background-color: #222;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ROCK WORLD</h1>
+        <p>La historia de la música que cambió el mundo</p>
+    </header>
+
+    <nav>
+        <a th:href="@{/index}">Inicio</a>
+        <a th:href="@{/historia}">Historia</a>
+        <a th:href="@{/bandas}">Bandas</a>
+    </nav>
+
+    <main>
+
+        <h2>La historia del Rock</h2>
+
+        <p>
+            El rock nació durante la década de 1950 en Estados Unidos,
+            combinando diferentes estilos musicales como el blues,
+            el country y el rhythm and blues.
+        </p>
+
+        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81"
+             alt="Cantante actuando en directo">
+
+        <section>
+            <h2>Los años 50: El nacimiento del Rock</h2>
+
+            <p>
+                Durante esta década aparecieron artistas como Elvis Presley,
+                Chuck Berry y Little Richard, que ayudaron a popularizar
+                el nuevo género musical.
+            </p>
+        </section>
+
+        <section>
+            <h2>Los años 60 y 70: La evolución</h2>
+
+            <p>
+                El rock comenzó a experimentar con nuevos sonidos.
+                Aparecieron bandas legendarias como The Beatles,
+                The Rolling Stones, Led Zeppelin y Black Sabbath.
+            </p>
+
+            <img src="https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee"
+                 alt="Guitarrista tocando en un concierto">
+        </section>
+
+        <section>
+            <h2>Los años 80: La edad dorada del Heavy Metal</h2>
+
+            <p>
+                El heavy metal alcanzó una enorme popularidad.
+                Bandas como Iron Maiden, Judas Priest, Metallica
+                y Scorpions conquistaron escenarios de todo el mundo.
+            </p>
+        </section>
+
+        <section>
+            <h2>Actualidad: El legado del Rock</h2>
+
+            <p>
+                Actualmente el rock sigue evolucionando y continúa
+                inspirando a nuevas generaciones de músicos y aficionados.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Rock World - 2026</p>
+    </footer>
+
+</body>
+</html>

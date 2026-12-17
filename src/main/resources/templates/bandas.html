@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock World - Bandas</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #151515;
+            color: white;
+        }
+
+        header {
+            background-color: #850000;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #222;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: red;
+        }
+
+        main {
+            text-align: center;
+            padding: 30px;
+        }
+
+        section {
+            margin: 40px auto;
+            max-width: 900px;
+        }
+
+        img {
+            width: 70%;
+            max-width: 600px;
+            border-radius: 10px;
+            margin: 15px;
+        }
+
+        a {
+            color: #ff5555;
+        }
+
+        footer {
+            background-color: #222;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ROCK WORLD</h1>
+        <p>La historia de la música que cambió el mundo</p>
+    </header>
+
+    <nav>
+        <a th:href="@{/index}">Inicio</a>
+        <a th:href="@{/historia}">Historia</a>
+        <a th:href="@{/bandas}">Bandas</a>
+    </nav>
+
+    <main>
+
+        <h2>Bandas legendarias del Rock y Heavy Metal</h2>
+
+        <p>
+            A lo largo de la historia han aparecido numerosas bandas
+            que han marcado el mundo de la música.
+            Estas son algunas de las más importantes.
+        </p>
+
+        <section>
+            <h2>Iron Maiden</h2>
+
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a"
+                 alt="Concierto de música rock">
+
+            <p>
+                Iron Maiden es una banda británica de Heavy Metal
+                fundada en 1975. Es conocida por sus canciones épicas,
+                sus espectaculares conciertos y su mascota Eddie.
+            </p>
+
+            <p>
+                <a href="https://www.ironmaiden.com/" target="_blank">
+                    Página oficial de Iron Maiden
+                </a>
+            </p>
+        </section>
+
+        <section>
+            <h2>Judas Priest</h2>
+
+            <img src="https://images.unsplash.com/photo-1501612780327-45045538702b"
+                 alt="Escenario de un concierto">
+
+            <p>
+                Judas Priest es una banda británica fundada en 1969.
+                Fue fundamental para el desarrollo del Heavy Metal
+                y es conocida por su potente sonido.
+            </p>
+
+            <p>
+                <a href="https://judaspriest.com/" target="_blank">
+                    Página oficial de Judas Priest
+                </a>
+            </p>
+        </section>
+
+        <section>
+            <h2>Scorpions</h2>
+
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3"
+                 alt="Festival de música">
+
+            <p>
+                Scorpions es una banda alemana fundada en 1965.
+                Alcanzó fama internacional gracias a canciones
+                como Rock You Like a Hurricane y Wind of Change.
+            </p>
+
+            <p>
+                <a href="https://www.the-scorpions.com/" target="_blank">
+                    Página oficial de Scorpions
+                </a>
+            </p>
+        </section>
+
+        <section>
+            <h2>Metallica</h2>
+
+            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea"
+                 alt="Concierto de Heavy Metal">
+
+            <p>
+                Metallica es una banda estadounidense fundada en 1981.
+                Es uno de los grupos más importantes del Thrash Metal
+                y ha vendido millones de discos en todo el mundo.
+            </p>
+
+            <p>
+                <a href="https://www.metallica.com/" target="_blank">
+                    Página oficial de Metallica
+                </a>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Rock World - 2026</p>
+    </footer>
+
+</body>
+</html>

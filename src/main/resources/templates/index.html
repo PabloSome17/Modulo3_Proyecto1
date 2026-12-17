@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock World - Inicio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #151515;
+            color: white;
+        }
+
+        header {
+            background-color: #850000;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #222;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: red;
+        }
+
+        main {
+            text-align: center;
+            padding: 30px;
+        }
+
+        img {
+            width: 70%;
+            max-width: 700px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #222;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ROCK WORLD</h1>
+        <p>La historia de la música que cambió el mundo</p>
+    </header>
+
+    <nav>
+        <a th:href="@{/index}">Inicio</a>
+        <a th:href="@{/historia}">Historia</a>
+        <a th:href="@{/bandas}">Bandas</a>
+    </nav>
+
+    <main>
+        <h2>Bienvenido al mundo del Rock</h2>
+
+        <p>
+            El rock es mucho más que un género musical.
+            Es una forma de expresión, libertad y rebeldía
+            que ha marcado generaciones.
+        </p>
+
+        <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea"
+             alt="Concierto de rock">
+
+        <h2>¿Qué encontrarás en esta web?</h2>
+
+        <ul>
+            <li>La historia y evolución del rock.</li>
+            <li>Las bandas más importantes del género.</li>
+            <li>Curiosidades sobre el mundo del heavy metal.</li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>Rock World - 2026</p>
+    </footer>
+
+</body>
+</html>
